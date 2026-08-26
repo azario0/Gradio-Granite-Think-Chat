@@ -87,6 +87,10 @@ The `chat_logic` function in the notebook is designed to handle this:
 4.  The text that appears after the `</think>` tag is treated as the final answer.
 5.  The Gradio UI is updated in real-time with the formatted output, providing a seamless view of the model's thought process.
 
+
+## Tutorial
+https://softwarejournal.blog/blog/gradio-granite-think-chat-explained/
+
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for more details.
